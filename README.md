@@ -5,7 +5,7 @@
 - Roll Number: 24BAI10559
 
 ## Chosen Software
-Git (Open Source Version Control System)
+Git (Open Source Version Control)
 
 ---
 
